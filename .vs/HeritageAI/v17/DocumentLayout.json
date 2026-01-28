@@ -1,0 +1,100 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\HeritageAI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{275B2574-8EF3-4FA3-A1B0-3D6BC9107FBE}|HeritageAI\\HeritageAI.csproj|e:\\heritageai\\heritageai\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{275B2574-8EF3-4FA3-A1B0-3D6BC9107FBE}|HeritageAI\\HeritageAI.csproj|solutionrelative:heritageai\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{275B2574-8EF3-4FA3-A1B0-3D6BC9107FBE}|HeritageAI\\HeritageAI.csproj|e:\\heritageai\\heritageai\\heritageai.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{275B2574-8EF3-4FA3-A1B0-3D6BC9107FBE}|HeritageAI\\HeritageAI.csproj|solutionrelative:heritageai\\heritageai.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{275B2574-8EF3-4FA3-A1B0-3D6BC9107FBE}|HeritageAI\\HeritageAI.csproj|e:\\heritageai\\heritageai\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{275B2574-8EF3-4FA3-A1B0-3D6BC9107FBE}|HeritageAI\\HeritageAI.csproj|solutionrelative:heritageai\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{275B2574-8EF3-4FA3-A1B0-3D6BC9107FBE}|HeritageAI\\HeritageAI.csproj|e:\\heritageai\\heritageai\\wwwroot\\data\\\u975E\u9057.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{275B2574-8EF3-4FA3-A1B0-3D6BC9107FBE}|HeritageAI\\HeritageAI.csproj|solutionrelative:heritageai\\wwwroot\\data\\\u975E\u9057.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{275B2574-8EF3-4FA3-A1B0-3D6BC9107FBE}|HeritageAI\\HeritageAI.csproj|e:\\heritageai\\heritageai\\wwwroot\\images\\feiyi.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{275B2574-8EF3-4FA3-A1B0-3D6BC9107FBE}|HeritageAI\\HeritageAI.csproj|solutionrelative:heritageai\\wwwroot\\images\\feiyi.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HeritageAI.csproj",
+              "DocumentMoniker": "E:\\HeritageAI\\HeritageAI\\HeritageAI.csproj",
+              "RelativeDocumentMoniker": "HeritageAI\\HeritageAI.csproj",
+              "ToolTip": "E:\\HeritageAI\\HeritageAI\\HeritageAI.csproj",
+              "RelativeToolTip": "HeritageAI\\HeritageAI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-28T06:40:12.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "E:\\HeritageAI\\HeritageAI\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "HeritageAI\\Controllers\\HomeController.cs",
+              "ToolTip": "E:\\HeritageAI\\HeritageAI\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "HeritageAI\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T05:02:19.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "feiyi.jpg",
+              "DocumentMoniker": "E:\\HeritageAI\\HeritageAI\\wwwroot\\images\\feiyi.jpg",
+              "RelativeDocumentMoniker": "HeritageAI\\wwwroot\\images\\feiyi.jpg",
+              "ToolTip": "E:\\HeritageAI\\HeritageAI\\wwwroot\\images\\feiyi.jpg",
+              "RelativeToolTip": "HeritageAI\\wwwroot\\images\\feiyi.jpg",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-01-28T03:35:08.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "\u975E\u9057.txt",
+              "DocumentMoniker": "E:\\HeritageAI\\HeritageAI\\wwwroot\\data\\\u975E\u9057.txt",
+              "RelativeDocumentMoniker": "HeritageAI\\wwwroot\\data\\\u975E\u9057.txt",
+              "ToolTip": "E:\\HeritageAI\\HeritageAI\\wwwroot\\data\\\u975E\u9057.txt",
+              "RelativeToolTip": "HeritageAI\\wwwroot\\data\\\u975E\u9057.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-01-28T03:25:50.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\HeritageAI\\HeritageAI\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "HeritageAI\\Views\\Home\\Index.cshtml",
+              "ToolTip": "E:\\HeritageAI\\HeritageAI\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "HeritageAI\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAAAFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-28T02:47:22.838Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

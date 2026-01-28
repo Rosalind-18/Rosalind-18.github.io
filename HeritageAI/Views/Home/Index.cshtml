@@ -1,0 +1,80 @@
+﻿@{
+    ViewData["Title"] = "非遗AI创作工具";
+}
+<!-- 新增Bootstrap样式引用，确保按钮/卡片样式正常 -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<div class="text-center">
+    <h1 class="display-4">非遗AI创作工具</h1>
+    <p>让AI帮你生成非遗风格的作品！</p>
+
+    <div class="mt-4">
+        <input type="text" id="promptInput" class="form-control w-50 mx-auto" placeholder="请输入你的创作灵感...">
+        <button onclick="generate()" class="btn btn-primary mt-3">生成作品</button>
+    </div>
+
+    <div id="resultArea" class="mt-5">
+        <!-- AI生成的结果会显示在这里 -->
+    </div>
+    <!-- 非遗静态素材展示区 -->
+    <div class="mt-8">
+        <h3 class="text-center text-secondary">非遗素材示例</h3>
+        <!-- 展示非遗图片（记得把jianzhi_1.jpg改成你实际的图片名） -->
+        <div class="mt-3 d-flex justify-content-center gap-4">
+            <img src="~/images/feiyi.jpg" alt="非遗示例" class="img-thumbnail" style="width: 200px; height: 200px; object-fit: cover;">
+        </div>
+        <!-- 展示非遗文案 -->
+        <div class="mt-3 w-50 mx-auto">
+            <div class="card">
+                <div class="card-header">非遗介绍</div>
+                <div class="card-body">
+                    <p class="card-text">
+                        非遗就像国人流淌在骨子里的文化底蕴与美学精髓，通过非遗，我们凝望着最初的凝望，感到另一颗心跨越时空，望见生命的力量之和。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<script>
+    async function generate() {
+        const prompt = document.getElementById('promptInput').value;
+        const resultArea = document.getElementById('resultArea');
+
+        if (!prompt) {
+            resultArea.innerHTML = '<div class="alert alert-warning">请输入创作灵感！</div>';
+            return;
+        }
+
+        resultArea.innerHTML = "<p>AI正在创作中，请稍候...</p>";
+
+        try {
+            const response = await fetch('/Home/GenerateFeiYiImage', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                body: `prompt=${encodeURIComponent(prompt)}`
+            });
+
+            const data = await response.json();
+
+            if (data.success) {
+                resultArea.innerHTML = `
+                    <div class="alert alert-success">
+                        <h4>生成结果：</h4>
+                        <p>基于你的灵感 "${prompt}"，AI创作了非遗作品！</p>
+                    </div>
+                    <img src="${data.imageUrl}" alt="AI生成的非遗作品"
+                         class="img-thumbnail mt-2" style="max-width: 500px; border-radius: 8px;">
+                    <p class="mt-2 text-muted">图片链接24小时内有效，建议右键保存</p>
+                `;
+            } else {
+                resultArea.innerHTML = `<div class="alert alert-danger">生成失败：${data.message}</div>`;
+            }
+        } catch (error) {
+            resultArea.innerHTML = '<div class="alert alert-danger">网络错误，无法连接AI服务器，请重试！</div>';
+            console.error('错误详情：', error);
+        }
+    }
+</script>
